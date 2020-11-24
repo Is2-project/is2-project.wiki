@@ -17,3 +17,45 @@ L'applicazione consiste in una web app (composta da un front-end in bootstrap e 
 |Matteo Giangrasso|201654|[johnfat5](https://github.com/johnfat5)|
 |Irini Fjora|202251|[fjob45](https://github.com/fjob45)|
 |Christian Stefani|204310|[stefanichristian](https://github.com/stefanichristian)|
+
+
+### Architettura
+
+L'architettura della nostra applicazione è quella tipica di un'applicazione di tipo RESTful, ossia c'è un web server che espone delle API che comunincano tramite il protocollo HTTP e utilizzando il formato JSON con un front-end in HTML/Javascript.
+
+L'intera applicazione è gestita da `express`, un modulo di `nodejs` per gestire un webserver, che gestisce sia la parte di front-end, che il back-end (APIs).
+
+![RESFful API architecture](https://www.seobility.net/en/wiki/images/f/f1/Rest-API.png)
+
+### Repository
+
+Il repository è stato organizzato in questo modo:
+- `/`:
+  - README.md, un file contente una piccola descrizione del progetto e alcune informazioni utili
+  - LICENSE.md, il file della licenza, nel nostro caso la GPL v3
+  - file di configurazione del pacchetto `npm` (package.json, package-lock.json, ...)
+  - `index.js`, punto di entrata della applicazione che si occupa di includere tutti gli altri file ed avviare il webserver
+- `/lib`: tutti i file javascript che si occupano del backend
+- `/views`: tutti i file HTML/JavaScript del front-end
+
+### Branching
+
+Il branch principale è il `main`, ogni qualvolta qualcuno iniziava ad implementare un nuova funzionalità, questa veniva implementata su un branch apposito che partiva dalla versione più recente del branch `main`.
+
+Una volta che la feature era stata completamente implemenetata e testata veniva eseguio il merge con il branch principale.
+
+### Definition of Done (DOD)
+
+Questo primo sprint è considerato terminato quando si avrà un'applicazione funzionante, deployata su heroku, che ha le seguenti funzionalità:
+- Gestione utenti:
+  - registrazione
+  - login
+  - logout
+- Gestione libri:
+  - creazione di un libro
+  - navigazione nei libri presenti con la possibilità di applicare filtri
+- Gestione recensioni
+  - creazione di una recensione
+  - modifica o eliminazione di una recensione (da parte dello stesso utente che l'ha creata)
+  - visualizzazione delle recensioni associate ad un libro
+  - visualizzazione delle recensioni scritte da un utente
