@@ -21,8 +21,11 @@ L'applicazione consiste in una web app (composta da un front-end in bootstrap e 
 ### Links
 
 [Heroku](https://group22-is2.herokuapp.com/)
+
 [Github repo](https://github.com/Is2-project/is2-project)
+
 [Github wiki](https://github.com/Is2-project/is2-project/wiki/Home/)
+
 
 ### Architettura
 
