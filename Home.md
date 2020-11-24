@@ -88,6 +88,7 @@ Questo primo sprint è considerato terminato quando si avrà un'applicazione fun
 ### Sprint planning
 
 [Sprint backlog, planning & burndown chart](https://docs.google.com/spreadsheets/d/1bxlqjJNZXwKy9NjdVnPg2Xtci3g35qqAuLHYI5seYdM/edit?usp=sharing)
+
 [Project board](https://github.com/Is2-project/is2-project/projects/1)
 
 ### Dinamiche di gruppo
@@ -102,6 +103,7 @@ Non sono stati riscontrati problemi riguardanti la gestione dei gruppi di lavoro
 ### Test cases
 
 [Test cases](https://docs.google.com/spreadsheets/d/1mTJPsM5DPcOer__JYMaARqjDF0Ts4TZEHRQk_bJFkGM/edit?usp=sharing)
+
 In questo documento sono presenti tutti i test cases riguardanti le funzionalità dell'applicazione (front-end e back-end)
 
 ### Sprint Demo
