@@ -44,8 +44,28 @@ Il branch principale è il `main`, ogni qualvolta qualcuno iniziava ad implement
 
 Una volta che la feature era stata completamente implemenetata e testata veniva eseguio il merge con il branch principale.
 
-### Definition of Done (DOD)
+## Definition of Done (DoD)
 
+Il rpgetto si ritiene concluso quando si avrà un'applicazione web funzionante, deployata su heroku, che avrà le seguenti funzionalità:
+- Gestione utenti:
+  - registrazione
+  - login
+  - logout
+  - assegnazione di titoli ad utenti più esperti, ossia utenti che hanno scritto molte recensioni e che ricevuto molteplici feedback positivi
+- Gestione libri:
+  - creazione di un libro
+  - navigazione nei libri presenti con la possibilità di applicare filtri
+- Gestione recensioni
+  - creazione di una recensione
+  - modifica o eliminazione di una recensione (da parte dello stesso utente che l'ha creata)
+  - visualizzazione delle recensioni associate ad un libro
+  - visualizzazione delle recensioni scritte da un utente
+  - valutazione (positiva/negativa) della recensione di un altro utente
+  - creazione di una discussione riguardante una recensione
+
+## Sprint #1
+
+### Sprint goal
 Questo primo sprint è considerato terminato quando si avrà un'applicazione funzionante, deployata su heroku, che ha le seguenti funzionalità:
 - Gestione utenti:
   - registrazione
@@ -59,3 +79,17 @@ Questo primo sprint è considerato terminato quando si avrà un'applicazione fun
   - modifica o eliminazione di una recensione (da parte dello stesso utente che l'ha creata)
   - visualizzazione delle recensioni associate ad un libro
   - visualizzazione delle recensioni scritte da un utente
+
+### Sprint planning
+
+[Sprint backlog, planning & burndown chart](https://docs.google.com/spreadsheets/d/1bxlqjJNZXwKy9NjdVnPg2Xtci3g35qqAuLHYI5seYdM/edit?usp=sharing)
+
+### Dinamiche di gruppo
+
+### Test cases
+
+[Test cases](https://docs.google.com/spreadsheets/d/1mTJPsM5DPcOer__JYMaARqjDF0Ts4TZEHRQk_bJFkGM/edit?usp=sharing)
+
+### Sprint Demo
+
+### Sprint retrospective
