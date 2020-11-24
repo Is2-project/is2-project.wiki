@@ -48,13 +48,13 @@ Il repository è stato organizzato in questo modo:
 
 ### Branching
 
-Il branch principale è il `main`, ogni qualvolta qualcuno iniziava ad implementare un nuova funzionalità, questa veniva implementata su un branch apposito che partiva dalla versione più recente del branch `main`.
+Il branch principale è il `main`, ogni qualvolta qualcuno inizia ad implementare un nuova funzionalità, questa viene implementata su un branch apposito che parte dalla versione più recente del branch `main`.
 
-Una volta che la feature era stata completamente implemenetata e testata veniva eseguio il merge con il branch principale.
+Una volta che la feature viene completamente implementata e testata viene eseguito il merge con il branch principale.
 
 ## Definition of Done (DoD)
 
-Il rpgetto si ritiene concluso quando si avrà un'applicazione web funzionante, deployata su heroku, che avrà le seguenti funzionalità:
+Il prgetto si ritiene concluso quando si avrà un'applicazione web funzionante, deployata su heroku, che avrà le seguenti funzionalità:
 - Gestione utenti:
   - registrazione
   - login
