@@ -18,6 +18,11 @@ L'applicazione consiste in una web app (composta da un front-end in bootstrap e 
 |Irini Fjora|202251|[fjob45](https://github.com/fjob45)|
 |Christian Stefani|204310|[stefanichristian](https://github.com/stefanichristian)|
 
+### Links
+
+[Heroku](https://group22-is2.herokuapp.com/)
+[Github repo](https://github.com/Is2-project/is2-project)
+[Github wiki](https://github.com/Is2-project/is2-project/wiki/Home/)
 
 ### Architettura
 
@@ -83,13 +88,39 @@ Questo primo sprint è considerato terminato quando si avrà un'applicazione fun
 ### Sprint planning
 
 [Sprint backlog, planning & burndown chart](https://docs.google.com/spreadsheets/d/1bxlqjJNZXwKy9NjdVnPg2Xtci3g35qqAuLHYI5seYdM/edit?usp=sharing)
+[Project board](https://github.com/Is2-project/is2-project/projects/1)
 
 ### Dinamiche di gruppo
+
+Il gruppo si trovava all'inizio di ogni giornata "lavorativa" per definire quello che era stato fatto la giornata precedente, i problemi che sono stati riscontrati e quello che sarebbe stato fatto durante quella giornata.
+In queste sessioni sono emerse diverse difficoltà meramente implementative che sono state chiarite e risolte con l'aiuto degli altri componenti del team.
+
+Nella divisione delle task il team si è diviso in due gruppi più piccoli, uno si sarebbe occupato delle task riguardanti utenti e autenticazione, mentre l'altro delle task riguardanti la gestione di libri e recensioni.
+
+Non sono stati riscontrati problemi riguardanti la gestione dei gruppi di lavoro e suddivisione delle task
 
 ### Test cases
 
 [Test cases](https://docs.google.com/spreadsheets/d/1mTJPsM5DPcOer__JYMaARqjDF0Ts4TZEHRQk_bJFkGM/edit?usp=sharing)
+In questo documento sono presenti tutti i test cases riguardanti le funzionalità dell'applicazione (front-end e back-end)
 
 ### Sprint Demo
 
+Una demo del applicazione è disponibile su [Heroku](https://group22-is2.herokuapp.com/).
+Per provare l'applicazione in locale questi sono i passi da seguire:
+- Clonare il repository:
+  ```
+  git clone https://github.com/Is2-project/is2-project.git
+  ```
+- Installazione delle dipendenze
+  ```
+  npm install
+  ```
+- Avvio del server
+  ```
+  npm start
+  ```
+A questo punto l'applicazione è raggiungibile a [http://localhost:8000](http://localhost:8000), oppure sulla porta specificata nella variabile d'ambiente `PORT`
+
 ### Sprint retrospective
+
