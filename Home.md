@@ -54,7 +54,7 @@ Una volta che la feature viene completamente implementata e testata viene esegui
 
 ## Definition of Done (DoD)
 
-Il prgetto si ritiene concluso quando si avrà un'applicazione web funzionante, deployata su heroku, che avrà le seguenti funzionalità:
+Il progetto si ritiene concluso quando si avrà un'applicazione web funzionante, deployata su heroku, che avrà le seguenti funzionalità:
 - Gestione utenti:
   - registrazione
   - login
