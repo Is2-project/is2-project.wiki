@@ -137,6 +137,7 @@ Considerando il fatto che i vari componenti del team avevano skills tecniche div
 Lo sprint goal è stato quasi interamente raggiunto, ci sono alcune piccole mancanze, che verrano inserite nel secondo sprint. Tra cui:
 - modifica o eliminazione di una recensione (da parte dello stesso utente che l'ha creata)
 - visualizzazione delle recensioni scritte da un utente
+- modifica dei dati personali di un utente 
 
 Una volta testata l'applicazione nel suo insieme abbiamo notato qualche mancanza che non era stata pensata in fase di progettazione, ad esempio:
 - un api per capire se si è fatto il login e in caso positivo che restituisce le informazioni dell'utente corrente
