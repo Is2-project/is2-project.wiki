@@ -33,7 +33,7 @@ L'architettura della nostra applicazione è quella tipica di un'applicazione di 
 
 L'intera applicazione è gestita da `express`, un modulo di `nodejs` per gestire un webserver, che gestisce sia la parte di front-end, che il back-end (APIs).
 
-![RESFful API architecture](https://www.seobility.net/en/wiki/images/f/f1/Rest-API.png)
+![RESFful API architecture](images/architecture.png)
 
 ### Repository
 
@@ -51,6 +51,8 @@ Il repository è stato organizzato in questo modo:
 Il branch principale è il `main`, ogni qualvolta qualcuno inizia ad implementare un nuova funzionalità, questa viene implementata su un branch apposito che parte dalla versione più recente del branch `main`.
 
 Una volta che la feature viene completamente implementata e testata viene eseguito il merge con il branch principale.
+
+![Branching graph](images/network.png)
 
 ## Definition of Done (DoD)
 
