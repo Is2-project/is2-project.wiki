@@ -129,7 +129,7 @@ A questo punto l'applicazione è raggiungibile a [http://localhost:8000](http://
 
 ### Sprint retrospective
 
-Considerando il fatto che i vari componenti del team avevano skills tecniche divere, il primo sprint è andato abbastanza bene.
+Considerando il fatto che i vari componenti del team avevano skills tecniche diverse, il primo sprint è andato abbastanza bene.
 È forse stato dedicato più tempo del dovuto ai daily scrum meetings proprio per risolvere problematiche di questo tipo, ma nelle ultime giornate tutti i componenti hanno iniziato a lavorare abbastanza autonomamente, prevediamo quindi che nel prossimo sprint non ci sarà più questo problema.
 
 Lo sprint goal è stato quasi interamente raggiunto, ci sono alcune piccole mancanze, che verrano inserite nel secondo sprint. Tra cui:
