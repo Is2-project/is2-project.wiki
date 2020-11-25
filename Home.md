@@ -137,7 +137,7 @@ Lo sprint goal è stato quasi interamente raggiunto, ci sono alcune piccole manc
 - visualizzazione delle recensioni scritte da un utente
 
 Una volta testata l'applicazione nel suo insieme abbiamo notato qualche mancanza che non era stata pensata in fase di progettazione, ad esempio:
-- un api per capire se si è fatto il login e in caso positivo che restituire le informazioni dell'utente corrente
+- un api per capire se si è fatto il login e in caso positivo che restituisce le informazioni dell'utente corrente
 - il fatto che un utente non possa inserire più di una recensione per uno stesso libro
 
 Queste due modifiche verranno inserite nel secondo sprint.
