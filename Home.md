@@ -131,3 +131,9 @@ A questo punto l'applicazione è raggiungibile a [http://localhost:8000](http://
 
 Considerando il fatto che i vari componenti del team avevano skills tecniche divere, il primo sprint è andato abbastanza bene.
 È forse stato dedicato più tempo del dovuto ai daily scrum meetings proprio per risolvere problematiche di questo tipo, ma nelle ultime giornate tutti i componenti hanno iniziato a lavorare abbastanza autonomamente, prevediamo quindi che nel prossimo sprint non ci sarà più questo problema.
+
+Una volta testata l'applicazione nel suo insieme abbiamo notato qualche mancanza che non era stata pensata in fase di progettazione, ad esempio:
+- un api per capire se si è fatto il login e in caso positivo che restituire le informazioni dell'utente corrente
+- il fatto che un utente non possa inserire più di una recensione per uno stesso libro
+
+Queste due modifiche verranno inserite nel secondo sprint.
