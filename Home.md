@@ -116,14 +116,35 @@ In questo documento sono presenti tutti i test cases riguardanti le funzionalit�
 Una demo del applicazione è disponibile su [Heroku](https://group22-is2.herokuapp.com/).
 Per provare l'applicazione in locale questi sono i passi da seguire:
 - Clonare il repository:
+
   ```
   git clone https://github.com/Is2-project/is2-project.git
   ```
 - Installazione delle dipendenze
+
   ```
   npm install
   ```
+- Configurazione:
+  Per poter avviare il server in locale bisogna creare un file di configurazione, chiamato `secrets.json`, nella root del progetto. Ecco il contenuto del file:
+
+  ```
+  {
+    "mongodb_url": "URL",
+    "mongodb_test_url": "URL",
+    "jwt_key_passphrase": "PASSPHRASE",
+    "jwt_key_public": "PUB KEY",
+    "jwt_key_private": "PRIVATE KEY"
+  }
+  ```
+  Dove:
+    - `mongodb_url` è l'url di connessione al database mongo
+    - `mongodb_test_url` è l'url di connessione al database mongo che verrà utilizzato da `npm test` (non obbligatorio)
+    - `jwt_key_passphrase` è la password per decodificare la chiave privata che verrà utilizzata per firmare i token JWT
+    - `jwt_key_public` è la chiave pubblica (formato PEM) per i token JWT
+    - `jwt_key_private` è la chiave privata (formato PEM) per i token JWT
 - Avvio del server
+
   ```
   npm start
   ```
