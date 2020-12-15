@@ -146,7 +146,7 @@ Per provare l'applicazione in locale questi sono i passi da seguire:
 - Avvio del server
 
   ```
-  npm start
+  node index.js
   ```
 A questo punto l'applicazione è raggiungibile a [http://localhost:8000](http://localhost:8000), oppure sulla porta specificata nella variabile d'ambiente `PORT`
 
