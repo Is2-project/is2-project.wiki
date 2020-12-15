@@ -170,7 +170,7 @@ Queste due modifiche verranno inserite nel secondo sprint.
 
 ### Sprint goal
 Il goal di questo sprint è portare a termine le funzionalità che non si erano implementate nello sprint #1, aggiungere la persistenza dei dati (Database con MongoDB), l'autenticazione sicura (JWT), la Continuous Integration (test con Jest, eseguiti su Travis e deploy su Heroku) e alcune piccole features come:
-- Esprimere giudizi verso recensioni sritte da altri utenti (like/dislike)
+- Esprimere giudizi verso recensioni scritte da altri utenti (like/dislike)
 - Conoscere il "livello" degli altri utenti in modo da capire se le recensioni che scrivono sono sincere e affidabili
 
 ### Sprint planning
