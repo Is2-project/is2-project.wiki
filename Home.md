@@ -22,7 +22,7 @@ L'applicazione consiste in una web app (composta da un front-end in bootstrap e 
 
 [Heroku](https://group22-is2.herokuapp.com/)
 
-[Specifiche API](https://app.swaggerhub.com/apis-docs/is2-group22/books-reviews/1.0)
+Specifiche API: [Apiary](https://is2project1.docs.apiary.io/), [SwaggerHub](https://app.swaggerhub.com/apis-docs/is2-group22/books-reviews/1.0)
 
 [Github repo](https://github.com/Is2-project/is2-project)
 
